@@ -1,0 +1,83 @@
+{
+  "pair_count": 6,
+  "pairs": [
+    {
+      "pair_id": "esg_risk_guidelines",
+      "topic": "ESG risk management guidelines",
+      "old_doc_id": "old_esg_risk_guidelines_consultation",
+      "new_doc_id": "new_esg_risk_guidelines_final",
+      "old_role": "old_corpus",
+      "new_role": "new_query_source",
+      "old_document_type": "consultation_paper",
+      "new_document_type": "guidelines",
+      "notes": "",
+      "old_doc_file": "Consultation papaer on draft Guidelines on ESG risks management.pdf",
+      "new_doc_file": "Final Guidelines on the management of ESG risks.pdf"
+    },
+    {
+      "pair_id": "credit_risk_adjustments_rts",
+      "topic": "Credit risk adjustments RTS",
+      "old_doc_id": "old_credit_risk_adjustments_draft_rts",
+      "new_doc_id": "new_credit_risk_adjustments_amending_rts",
+      "old_role": "old_corpus",
+      "new_role": "new_query_source",
+      "old_document_type": "draft_rts",
+      "new_document_type": "final_report_rts",
+      "notes": "",
+      "old_doc_file": "EBA-RTS-2013-04-draft_RTS_on_Credit_Risk_Adjustments.pdf",
+      "new_doc_file": "Final Report RTS amending RTS on CRAs.pdf"
+    },
+    {
+      "pair_id": "internal_governance_guidelines",
+      "topic": "Internal governance guidelines",
+      "old_doc_id": "old_internal_governance_final_report",
+      "new_doc_id": "new_internal_governance_consultation",
+      "old_role": "old_corpus",
+      "new_role": "new_query_source",
+      "old_document_type": "guidelines_final_report",
+      "new_document_type": "consultation_paper",
+      "notes": "Role assignment follows user-provided old/new split, even though filenames may not be chronological.",
+      "old_doc_file": "Final report on Guidelines on internal governance under CRD.pdf",
+      "new_doc_file": "Consultation Paper on draft revised Guidelines on internal governance.pdf"
+    },
+    {
+      "pair_id": "ecb_supervisory_priorities",
+      "topic": "ECB supervisory priorities",
+      "old_doc_id": "old_ecb_supervisory_priorities_2025_27",
+      "new_doc_id": "new_ecb_supervisory_priorities_2026_28",
+      "old_role": "old_corpus",
+      "new_role": "new_query_source",
+      "old_document_type": "supervisory_priorities",
+      "new_document_type": "supervisory_priorities",
+      "notes": "",
+      "old_doc_file": "Supervisory priorities 2025-27.pdf",
+      "new_doc_file": "ECB_supervisory_priorities_2026-28.pdf"
+    },
+    {
+      "pair_id": "ecb_annual_supervisory_activities",
+      "topic": "ECB annual supervisory activities",
+      "old_doc_id": "old_ecb_annual_supervisory_activities_2024",
+      "new_doc_id": "new_ecb_annual_supervisory_activities_2025",
+      "old_role": "old_corpus",
+      "new_role": "new_query_source",
+      "old_document_type": "annual_report",
+      "new_document_type": "annual_report",
+      "notes": "",
+      "old_doc_file": "ECB Annual Report on supervisory activities 2024.pdf",
+      "new_doc_file": "ECB_ssm_Annual_Report_on_supervisoy_activities_2025.pdf"
+    },
+    {
+      "pair_id": "ecb_internal_models_guide",
+      "topic": "ECB internal models guide",
+      "old_doc_id": "old_ecb_internal_models_guide_2024",
+      "new_doc_id": "new_ecb_internal_models_guide_2025",
+      "old_role": "old_corpus",
+      "new_role": "new_query_source",
+      "old_document_type": "supervisory_guide",
+      "new_document_type": "supervisory_guide",
+      "notes": "",
+      "old_doc_file": "ssm.supervisory_guides202402_internalmodels.nl.pdf",
+      "new_doc_file": "ssm.supervisory_guide202507.en.pdf"
+    }
+  ]
+}

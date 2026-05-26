@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.log
+
+# Large generated artifacts intentionally not tracked in this public package.
+artifacts/**/pooled_candidates.csv
+artifacts/**/pooled_candidates.jsonl
+artifacts/**/annotation_template.csv
+artifacts/**/qrels_annotated*.csv
+artifacts/**/evaluation_results*.json
+artifacts/**/queries/*.jsonl
+!artifacts/**/qrels_annotated*.summary.json
+!artifacts/**/queries/query_summary_compact.csv

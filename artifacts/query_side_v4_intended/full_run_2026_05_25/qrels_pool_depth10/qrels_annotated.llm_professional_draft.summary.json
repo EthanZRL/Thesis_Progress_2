@@ -1,0 +1,35 @@
+{
+  "input_csv": "artifacts/query_side_v4_intended/full_run_2026_05_25/qrels_pool_depth10/annotation_template.csv",
+  "output_csv": "artifacts/query_side_v4_intended/full_run_2026_05_25/qrels_pool_depth10/qrels_annotated.llm_professional_draft.csv",
+  "row_count": 31351,
+  "annotated_row_count": 31351,
+  "annotator": "LLM professional draft (gpt-5.1); not final human-reviewed qrels",
+  "status": "LLM professional draft only; not final human-reviewed qrels.",
+  "method": "LLM professional regulatory compliance annotation; no rule-based grading.",
+  "grade_counts": {
+    "1": 13989,
+    "2": 6291,
+    "0": 8458,
+    "3": 2613
+  },
+  "evidence_role_counts": {
+    "supervisory_context": 5326,
+    "condition": 2101,
+    "scope": 2829,
+    "background": 8581,
+    "definition": 469,
+    "legal_basis": 1254,
+    "not_relevant": 8458,
+    "comparable_obligation": 2276,
+    "exception": 57
+  },
+  "change_relation_counts": {
+    "unclear": 16073,
+    "reinterpreted": 1956,
+    "not_relevant": 8465,
+    "same": 2049,
+    "replaced": 253,
+    "expanded": 2523,
+    "narrowed": 32
+  }
+}

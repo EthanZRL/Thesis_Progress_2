@@ -1,0 +1,26 @@
+{
+  "artifact_root": "artifacts/query_side_v4_intended/full_run_2026_05_25",
+  "status": "completed_pipeline_run",
+  "llm_mode": "uva",
+  "model": "gpt-4.1-nano",
+  "summary_report": {
+    "output_dir": "artifacts/query_side_v4_intended/full_run_2026_05_25/llm_metadata_summaries",
+    "document_summaries": "artifacts/query_side_v4_intended/full_run_2026_05_25/llm_metadata_summaries/document_summaries.jsonl",
+    "section_summaries": "artifacts/query_side_v4_intended/full_run_2026_05_25/llm_metadata_summaries/section_summaries.jsonl",
+    "document_summary_count": 6,
+    "section_summary_count": 306
+  },
+  "query_report": {
+    "candidate_count": 882,
+    "query_count": 1764,
+    "decision_count": 1476,
+    "skipped_existing_chunk_count": 0,
+    "decisions": "artifacts/query_side_v4_intended/full_run_2026_05_25/queries/llm_query_decisions.jsonl",
+    "candidates": "artifacts/query_side_v4_intended/full_run_2026_05_25/queries/normative_candidates.jsonl",
+    "queries": "artifacts/query_side_v4_intended/full_run_2026_05_25/queries/new_normative_queries.jsonl"
+  },
+  "retrieval_root": "artifacts/query_side_v4_intended/full_run_2026_05_25/retrieval_matrix",
+  "qrels_csv": "artifacts/query_side_v4_intended/full_run_2026_05_25/qrels_pool_depth10/qrels_annotated.ai_draft.csv",
+  "evaluation_json": "artifacts/query_side_v4_intended/full_run_2026_05_25/evaluation/evaluation_results.ai_draft.grade2.json",
+  "terminal_summary_command": "python3 scripts/summarize_query_side_v4_evaluation.py --evaluation-json artifacts/query_side_v4_intended/full_run_2026_05_25/evaluation/evaluation_results.ai_draft.grade2.json"
+}

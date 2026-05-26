@@ -1,0 +1,9 @@
+litellm
+pandas
+numpy
+scikit-learn
+rank-bm25
+sentence-transformers
+pymupdf
+python-docx
+pillow

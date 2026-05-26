@@ -1,0 +1,30 @@
+{
+  "input_csv": "artifacts/query_side_v4_intended/full_run_2026_05_25/qrels_pool_depth10/annotation_template.csv",
+  "output_csv": "artifacts/query_side_v4_intended/full_run_2026_05_25/qrels_pool_depth10/qrels_annotated.ai_draft.csv",
+  "row_count": 31351,
+  "annotator": "AI-assisted draft (Codex); not final human-reviewed qrels",
+  "status": "AI-assisted draft only; not final human-reviewed qrels.",
+  "method": "Conservative rule-based draft using document-family, topic, lexical, normative, legal, scope, condition, and supervisory-context signals.",
+  "grade_counts": {
+    "0": 8538,
+    "1": 2896,
+    "2": 9502,
+    "3": 10415
+  },
+  "evidence_role_counts": {
+    "background": 2907,
+    "comparable_obligation": 5728,
+    "condition": 2304,
+    "definition": 514,
+    "legal_basis": 9193,
+    "not_relevant": 8538,
+    "scope": 1498,
+    "supervisory_context": 669
+  },
+  "change_relation_counts": {
+    "not_relevant": 8538,
+    "reinterpreted": 262,
+    "same": 18733,
+    "unclear": 3818
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "systems": [
+    "A1",
+    "A2",
+    "A3",
+    "A4"
+  ],
+  "query_variants": [
+    "Q1_LITERAL",
+    "Q2_HYDE_PRIOR",
+    "Q3_LITERAL_HYDE_FUSED"
+  ],
+  "old_chunk_count": 1449,
+  "query_count": 1764,
+  "llm_summary_dir": "artifacts/query_side_v4_intended/full_run_2026_05_25/llm_metadata_summaries",
+  "document_summary_count": 6,
+  "section_summary_count": 306,
+  "rankings": {
+    "Q1_LITERAL": {
+      "A1": "artifacts/query_side_v4_intended/full_run_2026_05_25/retrieval_matrix/Q1_LITERAL/A1.jsonl",
+      "A2": "artifacts/query_side_v4_intended/full_run_2026_05_25/retrieval_matrix/Q1_LITERAL/A2.jsonl",
+      "A3": "artifacts/query_side_v4_intended/full_run_2026_05_25/retrieval_matrix/Q1_LITERAL/A3.jsonl",
+      "A4": "artifacts/query_side_v4_intended/full_run_2026_05_25/retrieval_matrix/Q1_LITERAL/A4.jsonl"
+    },
+    "Q2_HYDE_PRIOR": {
+      "A1": "artifacts/query_side_v4_intended/full_run_2026_05_25/retrieval_matrix/Q2_HYDE_PRIOR/A1.jsonl",
+      "A2": "artifacts/query_side_v4_intended/full_run_2026_05_25/retrieval_matrix/Q2_HYDE_PRIOR/A2.jsonl",
+      "A3": "artifacts/query_side_v4_intended/full_run_2026_05_25/retrieval_matrix/Q2_HYDE_PRIOR/A3.jsonl",
+      "A4": "artifacts/query_side_v4_intended/full_run_2026_05_25/retrieval_matrix/Q2_HYDE_PRIOR/A4.jsonl"
+    },
+    "Q3_LITERAL_HYDE_FUSED": {
+      "A1": "artifacts/query_side_v4_intended/full_run_2026_05_25/retrieval_matrix/Q3_LITERAL_HYDE_FUSED/A1.jsonl",
+      "A2": "artifacts/query_side_v4_intended/full_run_2026_05_25/retrieval_matrix/Q3_LITERAL_HYDE_FUSED/A2.jsonl",
+      "A3": "artifacts/query_side_v4_intended/full_run_2026_05_25/retrieval_matrix/Q3_LITERAL_HYDE_FUSED/A3.jsonl",
+      "A4": "artifacts/query_side_v4_intended/full_run_2026_05_25/retrieval_matrix/Q3_LITERAL_HYDE_FUSED/A4.jsonl"
+    }
+  }
+}
